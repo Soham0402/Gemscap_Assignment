@@ -19,3 +19,4 @@ A real-time analytical application for statistical arbitrage and mean-reversion 
 ## 🤖 AI Usage Transparency
 - **Tools:** ChatGPT-4o / Gemini.
 - **Usage:** Used for debugging Streamlit `DuplicateElementKey` errors and optimizing OLS regression performance.
+<img width="3780" height="2139" alt="producer_consumer_architecture" src="https://github.com/user-attachments/assets/2692a110-04a1-4f0c-82fb-695e862aa6da" />
